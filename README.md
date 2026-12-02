@@ -2,7 +2,7 @@
 
 **Computer Science & AI undergraduate · Building useful, interactive software**
 
-![From an idea to something useful. Applied AI, document systems, and interactive web.](assets/banner.svg)
+![Anmol Shukla — Computer Science and Artificial Intelligence. Applied AI and full-stack development.](assets/banner.svg?version=2)
 
 I'm a second-year B.Tech student in **Computer Science & Engineering, specializing in Artificial Intelligence**, at **Medi-Caps University**, in a program offered in collaboration with **IBM**. Expected graduation: **2029**.
 

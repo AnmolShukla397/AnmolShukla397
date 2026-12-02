@@ -1,26 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
-<title id="title">Anmol Shukla — from an idea to something useful</title>
-<desc id="desc">Engineering portfolio focused on applied AI, document systems and interactive web applications.</desc>
-<rect width="1280" height="340" rx="12" fill="#14231f"/>
-<path d="M810 0V340M48 280H1232" stroke="#34463e"/>
-<g fill="#b8c6ba" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="2.3">
-<text x="48" y="48">ANMOL SHUKLA / ENGINEERING PORTFOLIO</text>
-<text x="48" y="310" font-size="11" letter-spacing="1.7">APPLIED AI</text>
-<text x="212" y="310" font-size="11" letter-spacing="1.7">DOCUMENT SYSTEMS</text>
-<text x="455" y="310" font-size="11" letter-spacing="1.7">INTERACTIVE WEB</text>
-</g>
-<g fill="#f3f0e7" font-family="Georgia,Times New Roman,serif" font-size="65" letter-spacing="-2">
-<text x="46" y="140">From an idea</text><text x="46" y="214">to something useful.</text>
-</g>
-<g fill="none" stroke="#738a78" stroke-width="1.4">
-<path d="M855 117H902V172H951M1007 172H1051V117H1123"/>
-<rect x="847" y="82" width="91" height="70" rx="8" fill="#1c3028"/>
-<rect x="951" y="137" width="91" height="70" rx="8" fill="#243a2e"/>
-<rect x="1064" y="82" width="91" height="70" rx="8" fill="#c8d8a8" stroke="#c8d8a8"/>
-<path d="M868 103H915M868 116H902M868 129H909M972 158L983 169L972 180M998 158L987 180"/>
-<path d="M1088 116L1102 129L1131 102" stroke="#26382c" stroke-width="3"/>
-</g>
-<g font-family="Arial,Helvetica,sans-serif" fill="#c1cbbd" font-size="12">
-<text x="847" y="70">01 / Understand</text><text x="951" y="231">02 / Build</text><text x="1064" y="70">03 / Evaluate</text>
-<text x="849" y="310" font-size="11" letter-spacing="1.2">CURIOSITY → CODE → PRACTICE</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" role="img" aria-labelledby="title desc">
+  <title id="title">Anmol Shukla — Computer Science and Artificial Intelligence</title>
+  <desc id="desc">Applied AI and full-stack development. Medi-Caps University, class of 2029.</desc>
+  <rect width="1280" height="330" rx="8" fill="#f4f2ed"/>
+  <rect x="60" y="51" width="30" height="3" fill="#315a75"/>
+  <text x="108" y="58" fill="#50585a" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" letter-spacing="1.6">COMPUTER SCIENCE &amp; ARTIFICIAL INTELLIGENCE</text>
+  <text x="56" y="164" fill="#22282b" font-family="Arial,Helvetica,sans-serif" font-size="86" font-weight="700" letter-spacing="-3.5">Anmol Shukla</text>
+  <text x="61" y="213" fill="#58636a" font-family="Arial,Helvetica,sans-serif" font-size="25" letter-spacing="-.25">Applied AI · Full-stack development</text>
+  <path d="M60 265H1220" stroke="#d5d6d1"/>
+  <text x="61" y="300" fill="#58636a" font-family="Arial,Helvetica,sans-serif" font-size="16">Medi-Caps University</text>
+  <text x="1219" y="300" fill="#58636a" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="16">Class of 2029</text>
+</svg>
