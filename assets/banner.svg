@@ -1,12 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" role="img" aria-labelledby="title desc">
-  <title id="title">Anmol Shukla — Computer Science and Artificial Intelligence</title>
-  <desc id="desc">Applied AI and full-stack development. Medi-Caps University, class of 2029.</desc>
-  <rect width="1280" height="330" rx="8" fill="#f4f2ed"/>
-  <rect x="60" y="51" width="30" height="3" fill="#315a75"/>
-  <text x="108" y="58" fill="#50585a" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" letter-spacing="1.6">COMPUTER SCIENCE &amp; ARTIFICIAL INTELLIGENCE</text>
-  <text x="56" y="164" fill="#22282b" font-family="Arial,Helvetica,sans-serif" font-size="86" font-weight="700" letter-spacing="-3.5">Anmol Shukla</text>
-  <text x="61" y="213" fill="#58636a" font-family="Arial,Helvetica,sans-serif" font-size="25" letter-spacing="-.25">Applied AI · Full-stack development</text>
-  <path d="M60 265H1220" stroke="#d5d6d1"/>
-  <text x="61" y="300" fill="#58636a" font-family="Arial,Helvetica,sans-serif" font-size="16">Medi-Caps University</text>
-  <text x="1219" y="300" fill="#58636a" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="16">Class of 2029</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+  <title id="title">Anmol Shukla — AI and Full-Stack Developer</title>
+  <desc id="desc">Python, React, TypeScript, and FastAPI. B.Tech Computer Science and AI student at Medi-Caps University, graduating in 2029.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1280" height="340" rx="8"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="340" fill="#11263e"/>
+    <path d="M1073 0H1280V340H907Z" fill="#18334d"/>
+    <path d="M1181 0H1280V340H1015Z" fill="#1e3d57"/>
+    <path d="M1073 0L907 340M1181 0L1015 340" fill="none" stroke="#36556c" stroke-width="1"/>
+    <path d="M0 0H7V340H0Z" fill="#78cdbb"/>
+    <text x="63" y="51" fill="#a9bacb" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" letter-spacing="2">COMPUTER SCIENCE &amp; ARTIFICIAL INTELLIGENCE</text>
+    <text x="59" y="140" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="70" font-weight="700" letter-spacing="-1.8">Anmol Shukla</text>
+    <text x="63" y="185" fill="#dae6f0" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="400">AI &amp; Full-Stack Developer</text>
+    <path d="M64 210H106" stroke="#78cdbb" stroke-width="3"/>
+    <text x="63" y="247" fill="#b4c6d6" font-family="Arial,Helvetica,sans-serif" font-size="17">Python</text>
+    <circle cx="134" cy="242" r="2" fill="#78cdbb"/>
+    <text x="154" y="247" fill="#b4c6d6" font-family="Arial,Helvetica,sans-serif" font-size="17">React</text>
+    <circle cx="221" cy="242" r="2" fill="#78cdbb"/>
+    <text x="241" y="247" fill="#b4c6d6" font-family="Arial,Helvetica,sans-serif" font-size="17">TypeScript</text>
+    <circle cx="343" cy="242" r="2" fill="#78cdbb"/>
+    <text x="363" y="247" fill="#b4c6d6" font-family="Arial,Helvetica,sans-serif" font-size="17">FastAPI</text>
+    <rect x="1058" y="73" width="144" height="144" rx="3" fill="#11263e" stroke="#50748a" stroke-width="1"/>
+    <path d="M1058 102V73H1087M1173 217H1202V188" fill="none" stroke="#78cdbb" stroke-width="3"/>
+    <text x="1129" y="167" fill="#eef6f9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" letter-spacing="-3">AS</text>
+    <path d="M63 282H1217" stroke="#426078" stroke-width="1"/>
+    <text x="63" y="315" fill="#b4c6d6" font-family="Arial,Helvetica,sans-serif" font-size="15">B.Tech CSE (AI) · Medi-Caps University</text>
+    <text x="1217" y="315" fill="#c2d2df" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="15">Class of 2029</text>
+  </g>
 </svg>
